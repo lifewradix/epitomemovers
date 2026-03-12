@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <title>Epitome Movers | Defined by Excellence</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:italic&family=Outfit:wght@300;400;600;900&display=swap');
+        
+        :root { 
+            --forest: #1B3022; 
+            --clay: #D4A373;
+            --cream: #FAFAF5;
+            --slate: #2C3333;
+        }
+
+        body { 
+            font-family: 'Outfit', sans-serif; 
+            background: var(--cream); 
+            color: var(--forest); 
+            line-height: 1.6;
+        }
+
+        .serif-italic { font-family: 'DM Serif Display', serif; font-style: italic; }
+        
+        /* Navigation */
+        .nav-blur {
+            background: rgba(250, 250, 245, 0.85);
+            backdrop-filter: saturate(180%) blur(15px);
+        }
+
+        /* Hero Layout */
+        .hero-visual {
+            border-radius: 40px 0 40px 0;
+            object-fit: cover;
+        }
+
+        .btn-custom {
+            background: var(--forest);
+            color: #fff;
+            padding: 1.25rem 2.5rem;
+            border-radius: 100px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .btn-custom:hover {
+            background: var(--clay);
+            transform: scale(1.05);
+        }
+
+        /* The "Organic" Grid */
+        .bento-item {
+            background: #fff;
+            padding: 3rem;
+            border-radius: 32px;
+            border: 1px solid rgba(27, 48, 34, 0.05);
+            transition: 0.3s ease;
+        }
+
+        .bento-item:hover {
+            box-shadow: 0 25px 50px -12px rgba(27, 48, 34, 0.1);
+        }
+
+        /* Form Styling */
+        .input-group label {
+            font-size: 0.7rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--clay);
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        input, select {
+            background: transparent !important;
+            border: none !important;
+            border-bottom: 2px solid #E5E5E1 !important;
+            color: var(--forest) !important;
+            padding: 1rem 0 !important;
+            width: 100%;
+            outline: none !important;
+            font-size: 1.1rem;
+        }
+
+        input:focus {
+            border-bottom-color: var(--clay) !important;
+        }
+
+        .whatsapp-bubble {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            width: 65px;
+            height: 65px;
+            border-radius: 22px; /* Slightly squircle for a modern look */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            z-index: 999;
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.2);
+        }
+
+        .clay-text { color: var(--clay); }
+        .forest-bg { background-color: var(--forest); }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/254721896311" class="whatsapp-bubble" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <nav class="fixed w-full z-[100] py-5 px-8 md:px-16 flex justify-between items-center nav-blur">
+        <div class="text-2xl font-black tracking-tight">
+            EPITOME<span class="clay-text">.</span>
+        </div>
+        <div class="hidden md:flex gap-12 font-semibold text-sm">
+            <a href="#about" class="hover:text-amber-700 transition">Approach</a>
+            <a href="#services" class="hover:text-amber-700 transition">Expertise</a>
+        </div>
+        <a href="#booking" class="bg-zinc-900 text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest">
+            Inquire
+        </a>
+    </nav>
+
+    <section class="pt-32 pb-20 px-6 md:px-16 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7">
+                <h1 class="text-6xl md:text-8xl font-black leading-[1.1] mb-8">
+                    Moving is an <br><span class="serif-italic clay-text">Art Form.</span>
+                </h1>
+                <p class="text-zinc-500 text-xl max-w-lg mb-10 font-light">
+                    We don't just haul boxes. We orchestrate transitions with the precision of a gallery installation.
+                </p>
+                <a href="#booking" class="btn-custom">
+                    Plan your transition <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="lg:col-span-5 relative">
+                <img src="image 6.jpeg" alt="Moving logistics" class="hero-visual w-full h-[550px]">
+                <div class="absolute -top-6 -right-6 forest-bg text-white p-6 rounded-2xl hidden md:block">
+                    <span class="text-xs uppercase tracking-widest opacity-60">Status</span>
+                    <p class="font-bold">Premium Tier</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white/50">
+        <div class="px-8 md:px-16 max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bento-item">
+                    <div class="w-12 h-12 forest-bg rounded-xl flex items-center justify-center mb-8">
+                        <i class="fa-solid fa-chess-king text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Strategic Moves</h3>
+                    <p class="text-zinc-500 text-sm">Tailored logistics for high-stakes residential and commercial environments.</p>
+                </div>
+                <div class="bento-item border-t-4 border-t-amber-600">
+                    <div class="w-12 h-12 forest-bg rounded-xl flex items-center justify-center mb-8">
+                        <i class="fa-solid fa-box-open text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">White Glove Packing</h3>
+                    <p class="text-zinc-500 text-sm">Every item is cataloged and protected with archival-grade materials.</p>
+                </div>
+                <div class="bento-item">
+                    <div class="w-12 h-12 forest-bg rounded-xl flex items-center justify-center mb-8">
+                        <i class="fa-solid fa-shield-halved text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Secured Custody</h3>
+                    <p class="text-zinc-500 text-sm">Premium storage solutions for assets that require absolute climate control.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-24 px-8 md:px-16">
+        <div class="max-w-4xl mx-auto bg-white p-12 md:p-20 rounded-[40px] shadow-sm">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">Let's <span class="serif-italic clay-text">Begin.</span></h2>
+                <p class="text-zinc-400">Share your vision, and we will handle the heavy lifting.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="input-group">
+                    <label>Pickup Location</label>
+                    <input type="text" id="fLoc" placeholder="Where from?">
+                </div>
+                <div class="input-group">
+                    <label>Destination</label>
+                    <input type="text" id="tLoc" placeholder="Where to?">
+                </div>
+                <div class="md:col-span-2">
+                    <label class="text-[0.7rem] font-black uppercase text-amber-600 mb-2 block">Relocation Scale</label>
+                    <select id="size">
+                        <option>Boutique (1-2 Rooms)</option>
+                        <option>Estate (4+ Rooms)</option>
+                        <option>Commercial Headquarters</option>
+                        <option>Private Gallery/Fine Art</option>
+                    </select>
+                </div>
+            </div>
+
+            <button onclick="sendRequest()" class="mt-16 w-full py-6 forest-bg text-white rounded-2xl font-bold uppercase tracking-[4px] text-xs hover:bg-zinc-800 transition">
+                Submit Inquiry
+            </button>
+        </div>
+    </section>
+
+    <footer class="py-16 px-8 text-center bg-zinc-50 border-t border-zinc-200">
+        <div class="text-3xl font-black mb-4 uppercase">EPITOME</div>
+        <p class="text-zinc-400 text-sm mb-10 max-w-xs mx-auto">Providing unmatched relocation services with a focus on integrity and discretion.</p>
+        <div class="flex justify-center gap-10 font-bold text-xs uppercase tracking-widest text-zinc-400">
+            <span>Nairobi</span>
+            <span>Mombasa</span>
+            <span>Kampala</span>
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Smooth reveal of elements
+        gsap.from(".hero-visual", {
+            scrollTrigger: ".hero-visual",
+            clipPath: "inset(100% 0% 0% 0%)",
+            duration: 1.5,
+            ease: "power4.inOut"
+        });
+
+        gsap.from("h1", { opacity: 0, x: -50, duration: 1, delay: 0.5 });
+
+        function sendRequest() {
+            const start = document.getElementById('fLoc').value;
+            const end = document.getElementById('tLoc').value;
+            const vol = document.getElementById('size').value;
+            const num = "254721896311";
+            
+            if(!start || !end) {
+                alert("Please specify the relocation points.");
+                return;
+            }
+
+            const text = `EPITOME INQUIRY%0A-----------------%0AFROM: ${start}%0ATO: ${end}%0ASCALE: ${vol}`;
+            window.open(`https://wa.me/${num}?text=${text}`);
+        }
+    </script>
+</body>
+</html>
